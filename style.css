@@ -36,13 +36,34 @@ body {
   padding: 20px 40px;
 }
 
-.social-buttons {
-  position: absolute;
-  top: 20px;
-  right: 40px;
+.top-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 40px;
   display: flex;
-  gap: 10px;
-  z-index: 10;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(10, 10, 15, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid #00f7ff;
+  box-shadow: 0 4px 20px rgba(0, 247, 255, 0.4);
+  z-index: 9999;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #00f7ff;
+  text-shadow: 0 0 10px rgba(0, 247, 255, 0.7);
+  letter-spacing: 1px;
 }
 
 .btn {
@@ -67,7 +88,7 @@ body {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  margin-top: 40px;
+  margin-top: 90px;
 }
 
 .left-side {
@@ -411,38 +432,43 @@ input[name=carousel-control] {
 
 .image-card {
   width: 175px;
-  height: 225px;
-  background-color: rgba(20, 26, 38, 0.85);
-  border: 2px solid #007bff;
-  border-radius: 14px;
+  height: 220px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  align-items: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
 }
 
 .image-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 24px rgba(0, 123, 255, 0.4);
+  transform: translateY(-5px);
 }
 
 .card-img {
   width: 100%;
   height: 175px;
   object-fit: cover;
-  display: block;
 }
 
 .card-desc {
-  height: 50px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #0095ff;
-  font-weight: 700;
-  font-size: 0.95rem;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  padding: 10px;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.pastki-yozuv {
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+  padding: 25px 15px;
+  background: rgba(0, 0, 0, 0.6);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 16px;
+  position: relative;
+  z-index: 2;
 }
